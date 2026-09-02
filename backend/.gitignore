@@ -1,0 +1,65 @@
+HELP.md
+
+# ================= MAVEN =================
+
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ================= SPRING / LOCAL SECRETS =================
+
+backend/src/main/resources/application-local.properties
+.env
+*.env
+
+# Prevent accidental local Spring configuration files
+
+**/application-local.properties
+
+# ================= STS =================
+
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ================= INTELLIJ IDEA =================
+
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# ================= NETBEANS =================
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ================= VS CODE =================
+
+.vscode/
+
+# ================= FRONTEND =================
+
+frontend/node_modules/
+frontend/dist/
+
+# ================= LOGS =================
+
+*.log
+
+# ================= OS FILES =================
+
+.DS_Store
+Thumbs.db
+desktop.ini
